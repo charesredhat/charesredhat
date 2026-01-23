@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning wdl, deeper Ml concepts
 - 💞️ I’m looking to collaborate on 
       Any Open source 
-      Genomics, house and farming automation, hydroponics, drones and machine learning
+      Genomics, hydroponics, AI, drones and machine learning
 - 📫 How to reach me 
       cstrittmatter@gmail.com
 <!---
