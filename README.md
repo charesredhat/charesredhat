@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @charesredhat
 - 👀 I’m interested in Drones, Adriano, Robotics, 3d printing and Genomics
-- 🌱 I’m currently learning wdl, deeper Ml concepts
+- 🌱 I am currently working in different AI development methodologies like RAG, PEFT and working with Agentic workflows, Ralph and Proactive angents
 - 💞️ I’m looking to collaborate on 
       Any Open source 
       Genomics, hydroponics, AI, drones and machine learning
