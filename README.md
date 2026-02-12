@@ -3,7 +3,7 @@
 - 🌱 I am currently working in different AI development methodologies like RAG, PEFT and working with Agentic workflows, Ralph and Proactive angents
 - 💞️ I’m looking to collaborate on 
       Any Open source 
-      Genomics, hydroponics, AI, drones and machine learning
+      Genomics, hydroponics, AI, drones and machine learning Projects
 - 📫 How to reach me 
       cstrittmatter@gmail.com
 <!---
